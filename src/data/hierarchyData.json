@@ -1,0 +1,114 @@
+{
+  "id": "root",
+  "name": "Equipments",
+  "type": "equipment-type",
+  "children": [
+    {
+      "id": "engine",
+      "name": "Engine",
+      "type": "equipment",
+      "children": [
+        {
+          "id": "main-engine",
+          "name": "Main Engine & Propulsion",
+          "type": "assembly"
+        },
+        {
+          "id": "power-gen",
+          "name": "Power Generation",
+          "type": "assembly"
+        },
+        {
+          "id": "aux-boiler",
+          "name": "Aux boiler",
+          "type": "assembly"
+        },
+        {
+          "id": "aux-machinery",
+          "name": "Aux machinary",
+          "type": "assembly"
+        },
+        {
+          "id": "electrical",
+          "name": "Electrical & Automation",
+          "type": "assembly"
+        },
+        {
+          "id": "tank-systems",
+          "name": "Tank Systems",
+          "type": "assembly"
+        },
+        {
+          "id": "dp-system",
+          "name": "DP System",
+          "type": "assembly"
+        },
+        {
+          "id": "others",
+          "name": "Others",
+          "type": "assembly"
+        }
+      ]
+    },
+    {
+      "id": "deck",
+      "name": "Deck",
+      "type": "equipment",
+      "children": [
+        {
+          "id": "deck-machinery",
+          "name": "Deck Machinary",
+          "type": "assembly"
+        },
+        {
+          "id": "cargo",
+          "name": "Cargo",
+          "type": "assembly"
+        },
+        {
+          "id": "lsa-ffa",
+          "name": "LSA/FFA",
+          "type": "assembly"
+        },
+        {
+          "id": "radio-navigation",
+          "name": "Radio & Navigation",
+          "type": "assembly"
+        },
+        {
+          "id": "deck-safety",
+          "name": "Safety Equipment",
+          "type": "assembly"
+        },
+        {
+          "id": "deck-handling",
+          "name": "Cargo Handling",
+          "type": "assembly"
+        },
+        {
+          "id": "deck-mooring",
+          "name": "Mooring & Anchoring",
+          "type": "assembly"
+        },
+        {
+          "id": "deck-others",
+          "name": "Others",
+          "type": "assembly"
+        }
+      ]
+    },
+    {
+      "id": "accommodation",
+      "name": "Accomodation",
+      "type": "equipment",
+      "children": []
+    },
+    {
+      "id": "misc",
+      "name": "Misc.",
+      "type": "equipment",
+      "children": []
+    }
+  ]
+}
+
