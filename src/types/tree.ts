@@ -28,6 +28,8 @@ export interface CustomNodeData extends Record<string, unknown> {
   expanded: boolean;
   hasChildren: boolean;
   level: number;
+  nodeColor?: string; // Pre-calculated background color (dark for expanded, light for collapsed)
+  textColor?: string; // Pre-calculated text color
   onToggle?: (nodeId: string) => void;
 }
 

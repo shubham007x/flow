@@ -52,7 +52,7 @@ function getTextColor(type: string, name: string): string {
  * Renders pill-shaped nodes with expand/collapse icons
  */
 export default function CustomNode({ data, id }: CustomNodeProps) {
-  const { label, type, expanded, hasChildren, onToggle } = data;
+  const { label, type, expanded, hasChildren, onToggle, nodeColor, textColor } = data;
 
   const handleExpandClick = useCallback((e: React.MouseEvent) => {
     e.stopPropagation();
@@ -70,19 +70,19 @@ export default function CustomNode({ data, id }: CustomNodeProps) {
     }
   }, [id, onToggle]);
 
-  const baseBgColor = getNodeColor(type, label);
-  const baseTextColor = getTextColor(type, label);
-  
-  // Apply different styling for expanded vs non-expanded nodes
-  // Expanded nodes: full color and opacity
-  // Non-expanded nodes: dull color with reduced opacity
-  const bgColor = expanded ? baseBgColor : `${baseBgColor} opacity-40 grayscale`;
-  const textColor = expanded ? baseTextColor : `${baseTextColor} opacity-60`;
+  // Use colors from data (pre-calculated based on level and expanded state)
+  // Fallback to type-based colors if not provided
+  const bgColor = nodeColor || getNodeColor(type, label);
+  const textColorFinal = textColor || getTextColor(type, label);
+
+  // Apply opacity/gray scale for collapsed nodes if using type-based colors
+  const opacityClass = (!nodeColor && !expanded) ? 'opacity-40' : 'opacity-100';
+  const saturationClass = (!nodeColor && !expanded) ? 'grayscale' : '';
 
   return (
-    <div className={`${bgColor} ${textColor} rounded-lg px-4 py-2 min-w-[200px] relative shadow-md hover:shadow-lg transition-all duration-200`}>
-      {/* Input handle on left */}
-      <Handle type="target" position={Position.Left} className="w-3 h-3" />
+    <div className={`${bgColor} ${textColorFinal} ${opacityClass} ${saturationClass} rounded-lg px-4 py-2 min-w-[200px] relative shadow-md hover:shadow-lg transition-all duration-200`}>
+      {/* Input handle on left - hidden */}
+      <Handle type="target" position={Position.Left} className="w-0 h-0 opacity-0 pointer-events-none" />
 
       {/* Node content */}
       <div className="flex items-center justify-between">
@@ -102,8 +102,8 @@ export default function CustomNode({ data, id }: CustomNodeProps) {
         )}
       </div>
 
-      {/* Output handle on right */}
-      <Handle type="source" position={Position.Right} className="w-3 h-3" />
+      {/* Output handle on right - hidden */}
+      <Handle type="source" position={Position.Right} className="w-0 h-0 opacity-0 pointer-events-none" />
     </div>
   );
 }
