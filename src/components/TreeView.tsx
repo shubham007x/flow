@@ -148,7 +148,7 @@ function TreeViewInner({ data }: TreeViewProps) {
           nodesDraggable={false}
           nodesConnectable={false}
           elementsSelectable={false}
-          onNodeClick={(event: { target: HTMLElement; }, node: { id: any; }) => {
+          onNodeClick={(event: React.MouseEvent<Element, MouseEvent>, node: Node<CustomNodeData>) => {
             // Check if click was on expand/collapse button
             const target = event.target as HTMLElement;
             if (target.closest('button') || target.tagName === 'BUTTON') {
