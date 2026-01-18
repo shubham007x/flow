@@ -95,7 +95,7 @@ export default function CustomNode({ data, id }: CustomNodeProps) {
             className="w-6 h-6 rounded-full bg-white flex items-center justify-center cursor-pointer hover:bg-gray-100 transition-colors flex-shrink-0"
             aria-label={expanded ? 'Collapse' : 'Expand'}
           >
-            <span className="text-black text-sm font-bold leading-none">
+            <span className="text-black text-sm font-bold leading-none ">
               {expanded ? '−' : '+'}
             </span>
           </button>

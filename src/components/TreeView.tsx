@@ -9,7 +9,7 @@ import {
   useEdgesState,
 } from '@xyflow/react';
 import type { Node } from '@xyflow/react';
-import type { TreeNode, CustomNodeData } from '../../types/tree';
+import type { TreeNode, CustomNodeData } from '../types/tree';
 import { convertTreeToFlowData, getExpandedNodesForSearch } from './utils/treeToFlow';
 import CustomNode from './CustomNode';
 import SearchBar from './SearchBar';
@@ -148,7 +148,7 @@ function TreeViewInner({ data }: TreeViewProps) {
           nodesDraggable={false}
           nodesConnectable={false}
           elementsSelectable={false}
-          onNodeClick={(event, node) => {
+          onNodeClick={(event: { target: HTMLElement; }, node: { id: any; }) => {
             // Check if click was on expand/collapse button
             const target = event.target as HTMLElement;
             if (target.closest('button') || target.tagName === 'BUTTON') {

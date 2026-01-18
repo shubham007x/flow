@@ -9,27 +9,150 @@
       "type": "equipment",
       "children": [
         {
-          "id": "main-engine",
+          "id": "main-engine-propulsion",
           "name": "Main Engine & Propulsion",
-          "type": "assembly"
+          "type": "assembly",
+          "children": [
+            {
+              "id": "main-engine",
+              "name": "Main Engine",
+              "type": "system",
+              "children": [
+                {
+                  "id": "air-exhaust-system",
+                  "name": "Air & Exhaust System",
+                  "type": "sub-system",
+                  "children": [
+                    {
+                      "id": "me-turbocharger",
+                      "name": "ME Turbocharger",
+                      "type": "component",
+                      "children": [
+                        {
+                          "id": "spare-parts-box",
+                          "name": "Spare Parts Box",
+                          "type": "part"
+                        },
+                        {
+                          "id": "seal",
+                          "name": "Seal",
+                          "type": "part"
+                        },
+                        {
+                          "id": "o-ring",
+                          "name": "O-Ring",
+                          "type": "part"
+                        },
+                        {
+                          "id": "seal-turbine-side",
+                          "name": "Seal - Turbine Side",
+                          "type": "part"
+                        },
+                        {
+                          "id": "seal-compressor-side",
+                          "name": "Seal - Compressor Side",
+                          "type": "part"
+                        },
+                        {
+                          "id": "seal-engine-mount",
+                          "name": "Seal - Engine Mount",
+                          "type": "part"
+                        },
+                        {
+                          "id": "seal-exhaust-flange",
+                          "name": "Seal - Exhaust Flange",
+                          "type": "part"
+                        },
+                        {
+                          "id": "seal-oil-pan",
+                          "name": "Seal - Oil Pan",
+                          "type": "part"
+                        },
+                        {
+                          "id": "seal-intake-manifold",
+                          "name": "Seal - Intake Manifold",
+                          "type": "part"
+                        },
+                        {
+                          "id": "seal-transmission-case",
+                          "name": "Seal - Transmission Case",
+                          "type": "part"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "aux-blower",
+                      "name": "Aux Blower",
+                      "type": "component"
+                    },
+                    {
+                      "id": "aux-blower-2",
+                      "name": "Aux Blower 2",
+                      "type": "component"
+                    },
+                    {
+                      "id": "charge-air-cooler",
+                      "name": "Charge Air Cooler",
+                      "type": "component"
+                    },
+                    {
+                      "id": "exhaust-valve-complete",
+                      "name": "Exhaust Valve Complete",
+                      "type": "component"
+                    }
+                  ]
+                },
+                {
+                  "id": "control-safety-system",
+                  "name": "Control & Safety System",
+                  "type": "sub-system"
+                },
+                {
+                  "id": "fuel-system",
+                  "name": "Fuel System",
+                  "type": "sub-system"
+                },
+                {
+                  "id": "cooling-water-system",
+                  "name": "Cooling Water System",
+                  "type": "sub-system"
+                },
+                {
+                  "id": "cylinder-liner-lubrication",
+                  "name": "Cylinder Liner & Lubrication",
+                  "type": "sub-system"
+                }
+              ]
+            },
+            {
+              "id": "propeller",
+              "name": "Propeller",
+              "type": "system"
+            },
+            {
+              "id": "shafting",
+              "name": "Shafting",
+              "type": "system"
+            }
+          ]
         },
         {
-          "id": "power-gen",
+          "id": "power-generation",
           "name": "Power Generation",
           "type": "assembly"
         },
         {
           "id": "aux-boiler",
-          "name": "Aux boiler",
+          "name": "Aux Boiler",
           "type": "assembly"
         },
         {
           "id": "aux-machinery",
-          "name": "Aux machinary",
+          "name": "Aux Machinery",
           "type": "assembly"
         },
         {
-          "id": "electrical",
+          "id": "electrical-automation",
           "name": "Electrical & Automation",
           "type": "assembly"
         },
@@ -44,7 +167,7 @@
           "type": "assembly"
         },
         {
-          "id": "others",
+          "id": "engine-others",
           "name": "Others",
           "type": "assembly"
         }
@@ -57,49 +180,127 @@
       "children": [
         {
           "id": "deck-machinery",
-          "name": "Deck Machinary",
-          "type": "assembly"
+          "name": "Deck Machinery",
+          "type": "assembly",
+          "children": [
+            {
+              "id": "winch-system",
+              "name": "Winch System",
+              "type": "system",
+              "children": [
+                {
+                  "id": "mooring-winch",
+                  "name": "Mooring Winch",
+                  "type": "component",
+                  "children": [
+                    {
+                      "id": "winch-drum",
+                      "name": "Winch Drum",
+                      "type": "part"
+                    },
+                    {
+                      "id": "winch-motor",
+                      "name": "Winch Motor",
+                      "type": "part"
+                    },
+                    {
+                      "id": "brake-system",
+                      "name": "Brake System",
+                      "type": "part"
+                    }
+                  ]
+                },
+                {
+                  "id": "anchor-winch",
+                  "name": "Anchor Winch",
+                  "type": "component"
+                }
+              ]
+            },
+            {
+              "id": "crane-system",
+              "name": "Crane System",
+              "type": "system",
+              "children": [
+                {
+                  "id": "deck-crane",
+                  "name": "Deck Crane",
+                  "type": "component"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "cargo",
-          "name": "Cargo",
-          "type": "assembly"
+          "id": "deck-equipment",
+          "name": "Deck Equipment",
+          "type": "assembly",
+          "children": [
+            {
+              "id": "hull-system",
+              "name": "Hull System",
+              "type": "system",
+              "children": [
+                {
+                  "id": "hull-plating",
+                  "name": "Hull Plating",
+                  "type": "component"
+                },
+                {
+                  "id": "hull-fittings",
+                  "name": "Hull Fittings",
+                  "type": "component"
+                }
+              ]
+            },
+            {
+              "id": "deck-fittings",
+              "name": "Deck Fittings",
+              "type": "system",
+              "children": [
+                {
+                  "id": "cleats-bollards",
+                  "name": "Cleats & Bollards",
+                  "type": "component"
+                },
+                {
+                  "id": "fairleads",
+                  "name": "Fairleads",
+                  "type": "component"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "lsa-ffa",
-          "name": "LSA/FFA",
-          "type": "assembly"
-        },
-        {
-          "id": "radio-navigation",
-          "name": "Radio & Navigation",
-          "type": "assembly"
-        },
-        {
-          "id": "deck-safety",
+          "id": "safety-equipment",
           "name": "Safety Equipment",
-          "type": "assembly"
-        },
-        {
-          "id": "deck-handling",
-          "name": "Cargo Handling",
-          "type": "assembly"
-        },
-        {
-          "id": "deck-mooring",
-          "name": "Mooring & Anchoring",
-          "type": "assembly"
-        },
-        {
-          "id": "deck-others",
-          "name": "Others",
-          "type": "assembly"
+          "type": "assembly",
+          "children": [
+            {
+              "id": "life-saving-appliances",
+              "name": "Life Saving Appliances",
+              "type": "system",
+              "children": [
+                {
+                  "id": "lifeboat",
+                  "name": "Lifeboat",
+                  "type": "component"
+                },
+                {
+                  "id": "liferaft",
+                  "name": "Liferaft",
+                  "type": "component"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
     {
       "id": "accommodation",
-      "name": "Accomodation",
+      "name": "Accommodation",
       "type": "equipment",
       "children": []
     },
@@ -111,4 +312,3 @@
     }
   ]
 }
-
