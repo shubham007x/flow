@@ -8,7 +8,7 @@ import {
   useNodesState,
   useEdgesState,
 } from '@xyflow/react';
-import type { Node } from '@xyflow/react';
+import type { Node, Edge } from '@xyflow/react';
 import type { TreeNode, CustomNodeData } from '../types/tree';
 import { convertTreeToFlowData, getExpandedNodesForSearch } from './utils/treeToFlow';
 import CustomNode from './CustomNode';
@@ -58,8 +58,8 @@ function TreeViewInner({ data }: TreeViewProps) {
   const [searchQuery, setSearchQuery] = useState<string>('');
 
   // React Flow state
-  const [nodes, setNodes, onNodesChange] = useNodesState([]);
-  const [edges, setEdges, onEdgesChange] = useEdgesState([]);
+  const [nodes, setNodes, onNodesChange] = useNodesState<Node<CustomNodeData>>([]);
+  const [edges, setEdges, onEdgesChange] = useEdgesState<Edge>([]);
 
   // Handle expand/collapse toggle
   // When expanding a node, collapse all its siblings
